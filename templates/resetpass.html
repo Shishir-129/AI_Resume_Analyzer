@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="auth-container">
+    <div class="auth-card">
+        <h3>Reset Password</h3>
+        
+        <form method="POST">
+            <label for="password">Enter new password :</label> 
+            <input type="password" name="password" id="password" placeholder="Enter new password" required><br>
+            
+            <label for="confirm_password">Confirm password :</label>
+            <input type="password" name="confirm_password" id="confirm_password" placeholder="Confirm password" required><br><br>
+            <button type="submit">Reset Password</button>
+        </form>
+
+    </div>
+</div>
+
+{% endblock %}

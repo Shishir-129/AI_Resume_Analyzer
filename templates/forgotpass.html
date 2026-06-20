@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="auth-container">
+    <div class="auth-card">
+        <h3>Forgot Password?</h3>
+        <p class="sub-text">
+            Enter your email and we'll send you a link to reset your password
+        </p>
+
+        <form method="POST">
+            <input type="email" name="email" placeholder="Enter your email" required><br><br>
+            <button type="submit">Send Reset Link</button>
+        </form>
+
+        <div class="switch-auth">
+            Remember your Password? <a href="/login">Back to Login</a>
+        </div>
+    </div>
+</div>
+
+{% endblock %}
+
+
+<!-- 
+Backend logic needed:
+    1. Verify email exists
+    2. Generate reset token
+    3. Send email with reset link
+    4. Create password reset page with token validation
+
+-->
