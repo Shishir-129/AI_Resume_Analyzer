@@ -15,17 +15,21 @@ def analyze_resume(resume_text, user_goal):
 
         Strict Rules:
         - Extract only relevant skills for this goal
-        - Remove irrelevant tools (excel for backend, etc )
+        - Remove irrelevant tools (excel for backend, etc)
         - Identify real gaps
-        - Generate roadmap only for missing fields
+        - Generate a detailed, step-by-step learning roadmap for missing skills
         - Make output DIFFERENT based on goal
 
         Return only JSON:
         {{
-        "skills": [],
-        "missing_skills": [],
-        "roadmap": [],
-        "interview_questions": []
+        "skills": ["skill1", "skill2"],
+        "missing_skills": ["skill1", "skill2"],
+        "roadmap": [
+            "Step 1: Description of what to learn and resources",
+            "Step 2: Description of what to learn and resources",
+            "Step 3: Description of what to learn and resources"
+        ],
+        "interview_questions": ["question1", "question2"]
         }}
 
         Resume:
